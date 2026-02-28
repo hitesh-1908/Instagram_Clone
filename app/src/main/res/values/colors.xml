@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="instabg">#152026</color>
+    <color name="blue">#0065e0</color>
+    <color name="instatext">#65747d</color>
+    <color name="instabtn">#0065e0</color>
+
+
+    <color name="instafirstclor">#3c43e5</color>
+    <color name="instacenterclor">#d34267</color>
+    <color name="instalastelon">#f6ac35</color>
+    <color name="statusbarcolor">#CECECE</color>
+    <color name="textcolor">#464646</color>
+</resources>
